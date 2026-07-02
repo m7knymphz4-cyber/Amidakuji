@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: "Yu Gothic", sans-serif;
+    background: #f5f7fa;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #1f4e79;
+}
+
+.input-area {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.box {
+    flex: 1;
+}
+
+textarea {
+    width: 100%;
+    height: 250px;
+    padding: 10px;
+    font-size: 16px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.option {
+    margin: 20px 0;
+}
+
+button {
+    background: #2f80ed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background: #1565c0;
+}
+
+#amidaCanvas {
+    width: 100%;
+    height: 600px;
+    border: 2px solid #ccc;
+    margin-top: 25px;
+    background: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #2f80ed;
+    color: white;
+}
+
+.buttons {
+    margin-top: 20px;
+}

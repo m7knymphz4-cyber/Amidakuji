@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あみだくじメーカー</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>あみだくじメーカー</h1>
+
+    <div class="input-area">
+
+        <div class="box">
+            <h2>参加者</h2>
+
+            <textarea id="players"
+            placeholder="1行に1人ずつ入力"></textarea>
+
+        </div>
+
+        <div class="box">
+            <h2>ゴール</h2>
+
+            <textarea id="goals"
+            placeholder="1行に1個ずつ入力"></textarea>
+
+        </div>
+
+    </div>
+
+    <div class="option">
+
+        <label>横線の密度</label>
+
+        <select id="density">
+            <option>少ない</option>
+            <option selected>普通</option>
+            <option>多い</option>
+        </select>
+
+    </div>
+
+    <button id="generate">
+        🎲 あみだ生成
+    </button>
+
+    <canvas id="amidaCanvas"></canvas>
+
+    <h2>結果一覧</h2>
+
+    <table id="resultTable">
+        <thead>
+            <tr>
+                <th>参加者</th>
+                <th>ゴール</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+    <div class="buttons">
+
+        <button id="copy">
+            📋 結果をコピー
+        </button>
+
+        <button id="save">
+            🖼 PNG保存
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
